@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Soumya ��️</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&amp;family=Great+Vibes&amp;family=Crimson+Text:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <script src="/_sdk/element_sdk.js"></script>
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    .font-montserrat { font-family: 'Montserrat', sans-serif; }
+    .font-vibes { font-family: 'Great Vibes', cursive; }
+    .font-crimson { font-family: 'Crimson Text', serif; }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    @keyframes slideInLeft {
+      from { opacity: 0; transform: translateX(-50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    
+    @keyframes slideInRight {
+      from { opacity: 0; transform: translateX(50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+    
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      10%, 30% { transform: scale(1.1); }
+      20%, 40% { transform: scale(1); }
+    }
+    
+    @keyframes sparkle {
+      0%, 100% { opacity: 0; transform: scale(0.5); }
+      50% { opacity: 1; transform: scale(1); }
+    }
+    
+    @keyframes rotateFlower {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    
+    .fade-in {
+      animation: fadeIn 1s ease-out forwards;
+    }
+    
+    .slide-in-left {
+      animation: slideInLeft 1s ease-out forwards;
+    }
+    
+    .slide-in-right {
+      animation: slideInRight 1s ease-out forwards;
+    }
+    
+    .float-animation {
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    .heartbeat {
+      animation: heartbeat 1.5s ease-in-out infinite;
+    }
+    
+    .sparkle {
+      animation: sparkle 2s ease-in-out infinite;
+    }
+    
+    .parallax {
+      transition: transform 0.1s ease-out;
+    }
+    
+    .glass-effect {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    .text-shadow-glow {
+      text-shadow: 0 0 20px rgba(255, 182, 193, 0.8), 0 0 40px rgba(255, 105, 180, 0.6);
+    }
+    
+    @keyframes particleFloat {
+      0% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+      10% { opacity: 1; }
+      90% { opacity: 1; }
+      100% { transform: translate(var(--tx), var(--ty)) rotate(var(--rotate)); opacity: 0; }
+    }
+    
+    .particle {
+      position: absolute;
+      animation: particleFloat 15s infinite;
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <div id="app-wrapper" class="min-h-full w-full overflow-auto relative" style="background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);"><!-- Animated particles -->
+   <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
+    <div class="particle text-2xl" style="left: 10%; top: 20%; --tx: 100px; --ty: -200px; --rotate: 360deg; animation-delay: 0s;">
+     💕
+    </div>
+    <div class="particle text-3xl" style="left: 80%; top: 10%; --tx: -150px; --ty: 300px; --rotate: -360deg; animation-delay: 2s;">
+     💖
+    </div>
+    <div class="particle text-2xl" style="left: 20%; top: 70%; --tx: 200px; --ty: -100px; --rotate: 360deg; animation-delay: 4s;">
+     🌹
+    </div>
+    <div class="particle text-4xl" style="left: 70%; top: 60%; --tx: -100px; --ty: -250px; --rotate: -360deg; animation-delay: 6s;">
+     ✨
+    </div>
+    <div class="particle text-2xl" style="left: 50%; top: 30%; --tx: 150px; --ty: 200px; --rotate: 360deg; animation-delay: 8s;">
+     💝
+    </div>
+    <div class="particle text-3xl" style="left: 30%; top: 50%; --tx: -120px; --ty: -180px; --rotate: -360deg; animation-delay: 10s;">
+     🌸
+    </div>
+   </div><!-- Hero Section -->
+   <section class="relative z-10 min-h-screen flex items-center justify-center px-4 py-20">
+    <div class="max-w-6xl w-full">
+     <div class="grid md:grid-cols-2 gap-12 items-center"><!-- Left: Text Content -->
+      <div class="text-center md:text-left space-y-6">
+       <div class="slide-in-left" style="animation-delay: 0.2s;">
+        <h1 id="hero-title" class="font-vibes text-6xl md:text-8xl text-shadow-glow" style="color: #ff69b4;">For Soumya</h1>
+       </div>
+       <div class="slide-in-left" style="animation-delay: 0.4s;">
+        <p class="font-crimson text-2xl md:text-3xl italic" style="color: #ffb6c1;">A message from the heart</p>
+       </div>
+       <div class="slide-in-left" style="animation-delay: 0.6s;">
+        <p class="font-montserrat text-lg" style="color: #e6e6fa;">Some feelings are too powerful to keep inside. Today, I gather the courage to share mine with you...</p>
+       </div>
+       <div class="slide-in-left" style="animation-delay: 0.8s;"><button onclick="scrollToLetter()" class="group px-8 py-4 font-montserrat font-semibold text-white rounded-full shadow-2xl transform hover:scale-105 transition-all duration-300" style="background: linear-gradient(135deg, #ff69b4, #ff1493);"> <span class="flex items-center gap-2"> Read My Letter <span class="group-hover:translate-x-1 transition-transform">💌</span> </span> </button>
+       </div>
+      </div><!-- Right: Beautiful Illustration -->
+      <div class="slide-in-right flex flex-col items-center gap-8" style="animation-delay: 0.4s;"><!-- Photo Frame -->
+       <div class="relative float-animation" style="animation-delay: 0.2s;">
+        <div class="relative w-64 h-64 rounded-full overflow-hidden border-4 shadow-2xl" style="border-color: #ff69b4; box-shadow: 0 0 40px rgba(255, 105, 180, 0.6);"><!-- Photo placeholder - replace with actual photo -->
+         <div class="w-full h-full flex items-center justify-center text-center p-8" style="background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);">
+          <div>
+           <div class="text-6xl mb-3">
+            💖
+           </div>
+           <div class="text-center text-white font-montserrat text-sm">
+            <img 
+             src="Soumya.jpeg"
+             alt="Soumya"
+               class="w-full h-full object-cover"
+/>
+
+           </div>
+          </div>
+         </div>
+        </div><!-- Decorative hearts around photo -->
+        <div class="absolute -top-4 -right-4 text-4xl sparkle">
+         💕
+        </div>
+        <div class="absolute -bottom-4 -left-4 text-4xl sparkle" style="animation-delay: 0.5s;">
+         💝
+        </div>
+        <div class="absolute top-1/2 -left-6 text-3xl sparkle" style="animation-delay: 1s;">
+         ✨
+        </div>
+        <div class="absolute top-1/2 -right-6 text-3xl sparkle" style="animation-delay: 1.5s;">
+         ⭐
+        </div>
+       </div>
+       <div class="relative float-animation"><!-- Central Rose SVG -->
+        <svg width="350" height="350" viewbox="0 0 400 400" class="heartbeat"><defs>
+          <lineargradient id="roseGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+           <stop offset="0%" style="stop-color:#ff1493;stop-opacity:1" />
+           <stop offset="50%" style="stop-color:#ff69b4;stop-opacity:1" />
+           <stop offset="100%" style="stop-color:#ffb6c1;stop-opacity:1" />
+          </lineargradient>
+          <lineargradient id="leafGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+           <stop offset="0%" style="stop-color:#90EE90;stop-opacity:1" />
+           <stop offset="100%" style="stop-color:#228B22;stop-opacity:1" />
+          </lineargradient>
+          <filter id="glow">
+           <fegaussianblur stddeviation="4" result="coloredBlur" />
+           <femerge>
+            <femergenode in="coloredBlur" />
+            <femergenode in="SourceGraphic" />
+           </femerge>
+          </filter>
+         </defs> <!-- Stem --> <rect x="195" y="200" width="10" height="180" fill="url(#leafGradient)" rx="5" /> <!-- Leaves --> <ellipse cx="150" cy="280" rx="35" ry="15" fill="url(#leafGradient)" transform="rotate(-30 150 280)" /> <ellipse cx="250" cy="320" rx="35" ry="15" fill="url(#leafGradient)" transform="rotate(30 250 320)" /> <!-- Rose petals (layered for 3D effect) --> <g filter="url(#glow)"><!-- Outer petals -->
+          <ellipse cx="200" cy="150" rx="60" ry="40" fill="url(#roseGradient)" opacity="0.7" transform="rotate(0 200 150)" />
+          <ellipse cx="200" cy="150" rx="60" ry="40" fill="url(#roseGradient)" opacity="0.7" transform="rotate(72 200 150)" />
+          <ellipse cx="200" cy="150" rx="60" ry="40" fill="url(#roseGradient)" opacity="0.7" transform="rotate(144 200 150)" />
+          <ellipse cx="200" cy="150" rx="60" ry="40" fill="url(#roseGradient)" opacity="0.7" transform="rotate(216 200 150)" />
+          <ellipse cx="200" cy="150" rx="60" ry="40" fill="url(#roseGradient)" opacity="0.7" transform="rotate(288 200 150)" /> <!-- Middle petals -->
+          <ellipse cx="200" cy="150" rx="40" ry="30" fill="url(#roseGradient)" opacity="0.85" transform="rotate(36 200 150)" />
+          <ellipse cx="200" cy="150" rx="40" ry="30" fill="url(#roseGradient)" opacity="0.85" transform="rotate(108 200 150)" />
+          <ellipse cx="200" cy="150" rx="40" ry="30" fill="url(#roseGradient)" opacity="0.85" transform="rotate(180 200 150)" />
+          <ellipse cx="200" cy="150" rx="40" ry="30" fill="url(#roseGradient)" opacity="0.85" transform="rotate(252 200 150)" />
+          <ellipse cx="200" cy="150" rx="40" ry="30" fill="url(#roseGradient)" opacity="0.85" transform="rotate(324 200 150)" /> <!-- Inner petals -->
+          <circle cx="200" cy="150" r="25" fill="#ff1493" opacity="0.9" />
+          <circle cx="200" cy="150" r="15" fill="#c71585" opacity="1" />
+         </g> <!-- Sparkles around rose --> <circle cx="140" cy="120" r="3" fill="#ffffff" class="sparkle" style="animation-delay: 0s;" /> <circle cx="260" cy="130" r="4" fill="#ffff00" class="sparkle" style="animation-delay: 0.5s;" /> <circle cx="180" cy="100" r="2" fill="#ffffff" class="sparkle" style="animation-delay: 1s;" /> <circle cx="230" cy="110" r="3" fill="#ffff00" class="sparkle" style="animation-delay: 1.5s;" />
+        </svg><!-- Floating hearts around rose -->
+        <div class="absolute -top-6 -left-6 text-4xl sparkle" style="animation-delay: 0.3s;">
+         💕
+        </div>
+        <div class="absolute -top-6 -right-6 text-3xl sparkle" style="animation-delay: 0.8s;">
+         💖
+        </div>
+        <div class="absolute -bottom-6 left-10 text-3xl sparkle" style="animation-delay: 1.3s;">
+         💗
+        </div>
+        <div class="absolute -bottom-6 right-10 text-4xl sparkle" style="animation-delay: 0.6s;">
+         💝
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Love Letter Section -->
+   <section id="letter-section" class="relative z-10 px-4 py-20">
+    <div class="max-w-4xl mx-auto"><!-- Decorative header -->
+     <div class="text-center mb-12 fade-in">
+      <div class="inline-flex items-center gap-4 text-5xl mb-4"><span>🌹</span> <span class="heartbeat">💌</span> <span>🌹</span>
+      </div>
+      <h2 class="font-vibes text-5xl md:text-6xl" style="color: #ffb6c1;">My Heart Speaks</h2>
+     </div><!-- Letter Card -->
+     <div class="glass-effect rounded-3xl p-8 md:p-12 shadow-2xl fade-in" style="animation-delay: 0.3s;"><!-- Letter ornaments -->
+      <div class="flex justify-center mb-8">
+       <svg width="200" height="40" viewbox="0 0 200 40"><path d="M0 20 Q50 5, 100 20 T200 20" stroke="#ff69b4" stroke-width="2" fill="none" opacity="0.5" /> <circle cx="100" cy="20" r="8" fill="#ff1493" /> <path d="M100 14 L102 18 L106 18 L103 21 L104 25 L100 22 L96 25 L97 21 L94 18 L98 18 Z" fill="#ffffff" />
+       </svg>
+      </div><!-- Greeting -->
+      <div class="text-center mb-8">
+       <h3 id="dear-name" class="font-vibes text-4xl md:text-5xl" style="color: #ff69b4;">Dear Soumya,</h3>
+      </div><!-- Letter body -->
+      <div class="space-y-6 font-crimson text-lg md:text-xl leading-relaxed" style="color: #f0f0f0;">
+       <p id="message-content" class="text-center md:text-left">From the moment I met you, my heart knew something special had arrived. Your smile brightens my darkest days, and your presence makes every moment magical. I've tried to find the words to express how I feel, but some feelings are too beautiful for words.</p>
+       <p class="text-center md:text-left">You are like a ray of sunshine breaking through the clouds, bringing warmth and light to my life. Every time I see you, my heart skips a beat. Your laughter is the most beautiful melody I've ever heard, and your kindness touches my soul in ways I never imagined possible.</p>
+       <p class="text-center md:text-left">I dream of sharing moments with you – walking hand in hand, watching sunsets together, and creating memories that will last a lifetime. You deserve all the happiness in the world, and I want to be the one who brings that happiness to you.</p>
+       <div class="text-center py-8">
+        <p class="font-vibes text-3xl md:text-4xl" style="color: #ff69b4;">Will you give me a chance to show you how much you mean to me?</p>
+        <div class="flex justify-center gap-4 mt-6 text-4xl"><span class="heartbeat">💖</span> <span class="heartbeat" style="animation-delay: 0.2s;">💕</span> <span class="heartbeat" style="animation-delay: 0.4s;">💗</span>
+        </div>
+       </div>
+      </div><!-- Signature -->
+      <div class="text-center md:text-right mt-12">
+       <p class="font-crimson text-xl italic" style="color: #ffb6c1;">Forever yours,</p>
+       <p id="signature-name" class="font-vibes text-3xl md:text-4xl mt-2" style="color: #ff69b4;">Your Secret Admirer</p>
+       <div class="flex justify-center md:justify-end gap-2 mt-4 text-2xl"><span>💝</span> <span>🌹</span> <span>💕</span>
+       </div>
+      </div><!-- Response buttons -->
+      <div id="response-buttons" class="mt-12 pt-8 border-t border-pink-300/30">
+       <p class="text-center font-montserrat text-lg mb-6" style="color: #ffb6c1;">What does your heart say?</p>
+       <div class="flex flex-col sm:flex-row gap-4 justify-center"><button onclick="handleResponse('yes')" class="group px-10 py-4 font-montserrat font-semibold text-white rounded-full shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300" style="background: linear-gradient(135deg, #ff1493, #ff69b4);"> <span class="flex items-center justify-center gap-2"> <span class="text-lg">Yes, I feel the same! 💕</span> </span> </button> <button onclick="handleResponse('maybe')" class="px-10 py-4 font-montserrat font-semibold rounded-full shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 glass-effect" style="color: #ffb6c1;"> Let me think about it 💭 </button>
+       </div>
+      </div><!-- Response message -->
+      <div id="response-message" class="hidden mt-8"></div>
+     </div><!-- Decorative footer -->
+     <div class="text-center mt-12 fade-in" style="animation-delay: 0.5s;">
+      <div class="inline-flex items-center gap-3 text-3xl"><span class="sparkle">✨</span> <span class="heartbeat">❤️</span> <span class="sparkle" style="animation-delay: 0.5s;">✨</span>
+      </div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="relative z-10 text-center py-8 px-4">
+    <p class="font-crimson text-lg" style="color: #9370db;">Made with endless love 💖 just for you</p>
+   </footer>
+  </div>
+  <script>
+    const defaultConfig = {
+      recipient_name: 'Soumya',
+      main_message: 'From the moment I met you, my heart knew something special had arrived. Your smile brightens my darkest days, and your presence makes every moment magical. I\'ve tried to find the words to express how I feel, but some feelings are too beautiful for words.',
+      signature: 'Your Secret Admirer'
+    };
+    
+    function scrollToLetter() {
+      document.getElementById('letter-section').scrollIntoView({ behavior: 'smooth' });
+    }
+    
+    function handleResponse(response) {
+      const buttonsDiv = document.getElementById('response-buttons');
+      const messageDiv = document.getElementById('response-message');
+      
+      buttonsDiv.classList.add('hidden');
+      messageDiv.classList.remove('hidden');
+      
+      if (response === 'yes') {
+        messageDiv.innerHTML = `
+          <div class="glass-effect rounded-2xl p-8 text-center border-2" style="border-color: #ff69b4;">
+            <div class="text-6xl mb-4">
+              <span class="inline-block heartbeat">🎉</span>
+              <span class="inline-block heartbeat" style="animation-delay: 0.2s;">💕</span>
+              <span class="inline-block heartbeat" style="animation-delay: 0.4s;">🎉</span>
+            </div>
+            <h3 class="font-vibes text-4xl md:text-5xl mb-4" style="color: #ff69b4;">You just made my dreams come true!</h3>
+            <p class="font-crimson text-xl" style="color: #f0f0f0;">
+              This is the happiest moment of my life! I promise to cherish you, support you, and make you smile every single day. Our beautiful journey together starts now! 💖
+            </p>
+            <div class="mt-6 flex justify-center gap-3 text-4xl">
+              <span>💑</span>
+              <span>💞</span>
+              <span>🌹</span>
+              <span>✨</span>
+            </div>
+          </div>
+        `;
+        createCelebration();
+      } else {
+        messageDiv.innerHTML = `
+          <div class="glass-effect rounded-2xl p-8 text-center border-2" style="border-color: #9370db;">
+            <div class="text-5xl mb-4">💭 🤗 💜</div>
+            <h3 class="font-vibes text-4xl mb-4" style="color: #ffb6c1;">Take all the time you need...</h3>
+            <p class="font-crimson text-xl" style="color: #f0f0f0;">
+              I understand that feelings need time to grow. I'll be here, waiting patiently, because some things are truly worth waiting for. My heart will always be open for you. 💜
+            </p>
+            <div class="mt-6 flex justify-center gap-3 text-3xl">
+              <span>🌸</span>
+              <span>⏳</span>
+              <span>💫</span>
+            </div>
+          </div>
+        `;
+      }
+    }
+    
+    function createCelebration() {
+      for (let i = 0; i < 50; i++) {
+        setTimeout(() => {
+          createFallingHeart();
+        }, i * 80);
+      }
+    }
+    
+    function createFallingHeart() {
+      const heart = document.createElement('div');
+      heart.textContent = ['❤️', '💕', '💖', '💗', '💝', '🌹', '✨', '💫'][Math.floor(Math.random() * 8)];
+      heart.style.cssText = `
+        position: fixed;
+        left: ${Math.random() * 100}%;
+        top: -50px;
+        font-size: ${20 + Math.random() * 30}px;
+        pointer-events: none;
+        z-index: 1000;
+        animation: particleFloat 4s linear forwards;
+        --tx: ${(Math.random() - 0.5) * 200}px;
+        --ty: ${window.innerHeight + 100}px;
+        --rotate: ${Math.random() * 720 - 360}deg;
+      `;
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 4000);
+    }
+    
+    // Parallax effect
+    document.addEventListener('mousemove', (e) => {
+      const moveX = (e.clientX - window.innerWidth / 2) * 0.01;
+      const moveY = (e.clientY - window.innerHeight / 2) * 0.01;
+      
+      document.querySelectorAll('.parallax').forEach((el) => {
+        el.style.transform = `translate(${moveX}px, ${moveY}px)`;
+      });
+    });
+    
+    // Element SDK integration
+    async function onConfigChange(config) {
+      const name = config.recipient_name || defaultConfig.recipient_name;
+      const message = config.main_message || defaultConfig.main_message;
+      const signature = config.signature || defaultConfig.signature;
+      
+      document.getElementById('hero-title').textContent = `For ${name}`;
+      document.getElementById('dear-name').textContent = `Dear ${name},`;
+      document.getElementById('message-content').textContent = message;
+      document.getElementById('signature-name').textContent = signature;
+    }
+    
+    function mapToCapabilities(config) {
+      return {
+        recolorables: [],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      };
+    }
+    
+    function mapToEditPanelValues(config) {
+      return new Map([
+        ['recipient_name', config.recipient_name || defaultConfig.recipient_name],
+        ['main_message', config.main_message || defaultConfig.main_message],
+        ['signature', config.signature || defaultConfig.signature]
+      ]);
+    }
+    
+    // Initialize SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c1efef2440547d6',t:'MTc2OTA4NDMyNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
